@@ -1,14 +1,13 @@
 // service-worker.js
-const CACHE_NAME = 'drawchat-v1';
+const CACHE_NAME = 'drawchat-v2';
 const ASSETS_TO_CACHE = [
-    '/',
-    '/index.html',
-    '/styles.css',
-    '/app.js',
-    '/manifest.json',
-    '/offline-page.html',
-    '/DeshCapstone.png'
- 
+    './',
+    './index.html',
+    './styles.css',
+    './app.js',
+    './manifest.json',
+    './offline-page.html',
+    './DeshCapstone.png'
 ];
 
 // Install event
